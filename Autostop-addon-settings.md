@@ -20,7 +20,7 @@ The service.autostop settings can be accessed via My add-ons and then Services w
 
 **Sleep Timer Playback Stop Option** - Adds option to stop playback when the sleep timer extension option is set to variable. This gives the flexibility to immediately stop playback vs. extending it for a selected amount of time. Default is disabled.  <br>
 
-Sleep Timer Pause Adjustment - Adjust sleep timer when playback is paused.  None = no change to timer.  Timer keeps running.  Pause = pause sleep timer during paused playback and resume when playback restarts.  Reset = pause sleep timer during paused playback and reset back to 0 when playback restarts.  Default is None. <br>
+**Sleep Timer Pause Adjustment** - Adjust sleep timer when playback is paused.  None = no change to timer.  Timer keeps running.  Pause = pause sleep timer during paused playback and resume when playback restarts.  Reset = pause sleep timer during paused playback and reset back to 0 when playback restarts.  Default is None. <br>
 
 **Activate Screensaver** - Activate Kodi screensaver when addon autostops paused playback. Default is disabled. <br>
 
