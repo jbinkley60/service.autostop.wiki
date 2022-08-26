@@ -1,4 +1,4 @@
-# Welcome to the service.autostop wiki!
+# Welcome to the service.autostop Wiki!
 
 An addon for Kodi (XBMC) which monitors video and music playback.  It allows users to selectively stop paused playback or stop  current playback after a certain amount of time.
 
