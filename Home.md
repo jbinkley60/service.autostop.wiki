@@ -9,7 +9,7 @@ An addon for Kodi (XBMC) which monitors video and music playback.  It allows use
 - Autostop current playback setting from 0 - 180 minutes in 10 to 60 minute intervals.
 - Automatically engage Kodi screensaver when stopping paused playback.
 - Adjustable GUI sleep timer notification with fixed and adjustable extension timer.
-- Ability to change sleep timer by calling addon from favourites or keyboard.xml (see [Readme](https://github.com/jbinkley60/service.autostop/blob/main/README.txt))
+- Ability to change sleep timer by calling addon from favourites or keyboard.xml (see [Readme](https://github.com/jbinkley60/service.autostop/blob/main/README.txt)) or the [External Sleep Timer Adjustment](https://github.com/jbinkley60/service.autostop/wiki/External-Sleep-Timer-Adjustment) Wiki page.
 
 
 
